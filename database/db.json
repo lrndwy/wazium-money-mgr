@@ -1,0 +1,86 @@
+{
+  "users": {
+    "6285890392419@s.whatsapp.net": {
+      "id": "6285890392419@s.whatsapp.net",
+      "name": "Hafiz",
+      "transactions": [
+        {
+          "id": "b38d8d5b-9954-419d-9b18-77a30a657f8b",
+          "amount": 20000,
+          "type": "income",
+          "categoryId": "3660962d-6583-414e-9a8d-9199a3c48b3f",
+          "accountId": "17d34684-90b1-4561-b78e-dc060b2c010d",
+          "date": "2025-07-22T18:03:14.743Z",
+          "note": "Nasi Goreng"
+        }
+      ],
+      "categories": [
+        {
+          "id": "3660962d-6583-414e-9a8d-9199a3c48b3f",
+          "name": "Makan",
+          "type": "income"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "17d34684-90b1-4561-b78e-dc060b2c010d",
+          "name": "BCA",
+          "type": "Bank",
+          "balance": 20000
+        },
+        {
+          "id": "5a85fe69-9855-4189-8512-9e44eb7ba4f6",
+          "name": "Seabank",
+          "type": "Bank",
+          "balance": 0
+        }
+      ]
+    },
+    "6285709421993@s.whatsapp.net": {
+      "id": "6285709421993@s.whatsapp.net",
+      "name": "kontol",
+      "transactions": [
+        {
+          "id": "1813b799-3920-4a60-b600-faa1210619a0",
+          "amount": 50000,
+          "type": "income",
+          "categoryId": "3ec2e814-cd00-4326-ad80-cf995c514fdd",
+          "accountId": "dbe1b4d3-7ab3-46fa-9d50-0f86e034620c",
+          "date": "2025-07-22T16:52:39.386Z",
+          "note": ""
+        },
+        {
+          "id": "6cde4ba3-f98c-467e-9928-9e62d4b1b55b",
+          "amount": 50000,
+          "type": "income",
+          "categoryId": "3ec2e814-cd00-4326-ad80-cf995c514fdd",
+          "accountId": "dbe1b4d3-7ab3-46fa-9d50-0f86e034620c",
+          "date": "2025-07-22T16:53:42.148Z",
+          "note": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": "3ec2e814-cd00-4326-ad80-cf995c514fdd",
+          "name": "Sempak",
+          "type": "income"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "dbe1b4d3-7ab3-46fa-9d50-0f86e034620c",
+          "name": "Peler",
+          "type": "E-Wallet",
+          "balance": 100000
+        }
+      ]
+    },
+    "6281219769477@s.whatsapp.net": {
+      "id": "6281219769477@s.whatsapp.net",
+      "name": "gozi",
+      "transactions": [],
+      "categories": [],
+      "accounts": []
+    }
+  }
+}

@@ -97,3 +97,70 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 > Dibuat oleh [LRNDWY](https://github.com/lrndwyy) — Instagram: [@lrnd.__](https://instagram.com/lrnd.__)
+
+## 📊 WhatsApp Personal Finance Bot
+
+### Fitur Utama
+- Kelola pemasukan & pengeluaran
+- Laporan pemasukan & pengeluaran
+- Kategori pemasukan & pengeluaran
+- Kelola akun (Bank, Cash, Tabungan, dll)
+- Generate chart statistik (gambar)
+- Integrasi AI Gemini untuk rekap & saran
+
+### Struktur Project
+
+```
+assets/
+  images/
+    wazium.png
+    charts/                # Chart statistik
+commandHandler.js
+config.js
+index.js
+lib/
+  color.js
+  functions.js
+  handler.js
+  loader.js
+  db.js                   # Modul database
+  chart.js                # Modul chart
+  aiGemini.js             # Modul AI Gemini
+models/
+  account.js
+  category.js
+  transaction.js
+  index.js
+controllers/
+  accountController.js
+  categoryController.js
+  transactionController.js
+  reportController.js
+  aiController.js
+  index.js
+service/
+  wazium.js
+  whatsapp.js             # Handler WhatsApp
+session/
+database/
+  db.json                 # Database file
+utils/
+  formatter.js
+  validator.js
+  index.js
+```
+
+### Alur Utama
+1. User mengirim pesan/tombol ke WhatsApp
+2. Handler WhatsApp menerima & parsing pesan
+3. commandHandler.js mendistribusikan ke controller
+4. Controller memproses logika (CRUD, laporan, chart, AI)
+5. lib/ menyediakan utilitas (db, chart, AI)
+6. assets/images/charts/ menyimpan chart
+7. Bot membalas ke user dengan pesan, tombol, atau gambar chart
+
+### Teknologi
+- Database: lowdb (file-based)
+- Chart: quickchart.io
+- AI: Gemini API
+- WhatsApp: whatsapp-web.js/baileys/venom-bot
